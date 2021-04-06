@@ -7,6 +7,4 @@ Welcome,
 
 As it is described in use case diagram, our customer can easily pick one of our beautiful destinations and make a reservation in our travel agency. Pick the Blue Bat Travel agency and feel the thrill of upcoming holiday.
 
-Ps: 
-Blue Bat Travel Agency LTD has no relationship to the cheesiness bats, their consummation or possible spread of the Covid-19 virus. 
- 
+
